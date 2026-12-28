@@ -2,15 +2,9 @@
 
 I graduated from SNHU with a BS in Computer Science. Right now I'm a Search Engine Evaluator at TELUS Digital and do data labeling for Handshake AI. In my free time I make things I'd want to use, or that just sound fun.
 
-Stuff I've made:
+Stuff I use: Python, JavaScript, Java, C++, SQL, MongoDB, Angular, Node.js, Git
 
-- [Pirate AI](https://github.com/Giogioanni/pirate-ai-agent): started as a class project, then I came back and taught the pirate to solve mazes it's never seen
-- [Pomodoro Timer](https://giogioanni.github.io/neon-genesis-pomodoro-timer/): an Evangelion focus timer with lofi music, runs in your browser
-- [Password Generator](https://github.com/Giogioanni/password-gen): a little Windows app, open it and hit copy
-
-<img src="https://raw.githubusercontent.com/Giogioanni/pirate-ai-agent/main/images/pirate.gif" alt="The pirate finding the treasure in six different mazes" width="450">
-
-I mostly use Python, JavaScript, Java and C++, and I'm learning Rust and R.
+Right now I'm learning Rust and R.
 
 You can reach me at gioanni.gm@gmail.com or here:
 
